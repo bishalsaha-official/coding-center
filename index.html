@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coding Center - C/></title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .card-hover {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card-hover:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    }
+  </style>
+</head>
+
+<body class="min-h-screen bg-base-100">
+  <!-- Navigation -->
+  <div class="navbar bg-base-100 sticky top-0 z-50 shadow-md">
+    <div class="navbar-start">
+      <div class="dropdown">
+        <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16"></path>
+          </svg>
+        </div>
+        <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="business.html">Business Ideas</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="spin.html">Spin Wheel</a></li>
+        </ul>
+      </div>
+      <a class="btn btn-ghost text-xl font-bold" href="index.html">Coding Center <span
+          class="text-primary">C/></span></a>
+    </div>
+    <div class="navbar-center hidden lg:flex">
+      <ul class="menu menu-horizontal px-1">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="business.html">Business Ideas</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="spin.html">Spin Wheel</a></li>
+      </ul>
+    </div>
+    <div class="navbar-end">
+      <button class="btn btn-ghost btn-circle theme-toggle">
+        <i class="fas fa-moon"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero min-h-screen bg-gradient-to-br from-primary to-secondary text-primary-content">
+    <div class="hero-content text-center">
+      <div class="max-w-2xl">
+        <h1 class="mb-5 text-5xl font-bold fade-in">Unlock Your Digital Future</h1>
+        <p class="mb-5 fade-in">Master in-demand tech skills with our comprehensive courses. From basic computer
+          literacy to advanced web development and digital marketing.</p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center fade-in">
+          <a href="courses.html" class="btn btn-accent btn-lg">Explore Courses</a>
+          <a href="spin.html" class="btn btn-outline btn-lg">Get Discount</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="py-16 bg-base-200">
+    <div class="container mx-auto px-4">
+      <h2 class="text-4xl font-bold text-center mb-12 fade-in">Why Choose Coding Center?</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="card bg-base-100 shadow-xl card-hover fade-in">
+          <div class="card-body text-center">
+            <div class="text-5xl text-primary mb-4">
+              <i class="fas fa-laptop-code"></i>
+            </div>
+            <h3 class="card-title justify-center">Practical Learning</h3>
+            <p>Hands-on projects and real-world applications to build your portfolio.</p>
+          </div>
+        </div>
+        <div class="card bg-base-100 shadow-xl card-hover fade-in">
+          <div class="card-body text-center">
+            <div class="text-5xl text-primary mb-4">
+              <i class="fas fa-user-graduate"></i>
+            </div>
+            <h3 class="card-title justify-center">Expert Instructors</h3>
+            <p>Learn from industry professionals with years of experience.</p>
+          </div>
+        </div>
+        <div class="card bg-base-100 shadow-xl card-hover fade-in">
+          <div class="card-body text-center">
+            <div class="text-5xl text-primary mb-4">
+              <i class="fas fa-briefcase"></i>
+            </div>
+            <h3 class="card-title justify-center">Career Support</h3>
+            <p>Get help with job placement and freelancing opportunities.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Courses Preview -->
+  <section class="py-16 bg-base-100">
+    <div class="container mx-auto px-4">
+      <h2 class="text-4xl font-bold text-center mb-4 fade-in">Popular Courses</h2>
+      <p class="text-center text-lg mb-12 max-w-2xl mx-auto fade-in">Start your journey with our most sought-after
+        courses designed for beginners and professionals alike.</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Basic Computer Course -->
+        <div class="card bg-base-200 shadow-xl card-hover fade-in">
+          <div class="card-body">
+            <h3 class="card-title text-primary">Basic Computer</h3>
+            <p class="text-lg font-semibold">Fee: 3,499৳</p>
+            <ul class="list-disc pl-5 mt-2">
+              <li>Bangla & English Typing</li>
+              <li>Microsoft Office Suite</li>
+              <li>Internet & Email</li>
+              <li>Data Entry</li>
+              <li>Cloud & Online Services</li>
+            </ul>
+            <div class="card-actions justify-end mt-4">
+              <a href="courses.html" class="btn btn-primary">Learn More</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Digital Marketing Course -->
+        <div class="card bg-base-200 shadow-xl card-hover fade-in">
+          <div class="card-body">
+            <h3 class="card-title text-primary">Digital Marketing</h3>
+            <p class="text-lg font-semibold">Fee: 6,499৳</p>
+            <ul class="list-disc pl-5 mt-2">
+              <li>Facebook & Instagram Ads</li>
+              <li>SEO & Content Marketing</li>
+              <li>YouTube Marketing</li>
+              <li>Pixel Setup</li>
+              <li>Marketplace Strategies</li>
+            </ul>
+            <div class="card-actions justify-end mt-4">
+              <a href="courses.html" class="btn btn-primary">Learn More</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Web Design Course -->
+        <div class="card bg-base-200 shadow-xl card-hover fade-in">
+          <div class="card-body">
+            <h3 class="card-title text-primary">Web Design</h3>
+            <p class="text-lg font-semibold">Fee: 9,999৳</p>
+            <ul class="list-disc pl-5 mt-2">
+              <li>HTML5 & CSS3</li>
+              <li>Bootstrap & JavaScript</li>
+              <li>WordPress Development</li>
+              <li>Build Real Websites</li>
+              <li>Portfolio Projects</li>
+            </ul>
+            <div class="card-actions justify-end mt-4">
+              <a href="courses.html" class="btn btn-primary">Learn More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-12 fade-in">
+        <a href="courses.html" class="btn btn-outline btn-lg">View All Courses</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="py-16 bg-primary text-primary-content">
+    <div class="container mx-auto px-4 text-center">
+      <h2 class="text-4xl font-bold mb-6 fade-in">Ready to Start Your Tech Journey?</h2>
+      <p class="text-xl mb-8 max-w-2xl mx-auto fade-in">Join hundreds of students who have transformed their careers
+        with our courses.</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center fade-in">
+        <a href="contact.html" class="btn btn-accent btn-lg">Enroll Now</a>
+        <a href="spin.html" class="btn btn-outline btn-lg">Get Discount</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer footer-center p-10 bg-base-200 text-base-content rounded">
+    <aside>
+      <h2 class="text-2xl font-bold">Coding Center <span class="text-primary">C/></span></h2>
+      <p class="font-bold">
+        Chini Mosque, Saidpur, Nilphamari
+      </p>
+      <p>Contact: 01309231868</p>
+      <p>Email: cse.bishalsaha@gmail.com</p>
+    </aside>
+    <nav>
+      <div class="grid grid-flow-col gap-4">
+        <a class="link link-hover" href="about.html">About us</a>
+        <a class="link link-hover" href="contact.html">Contact</a>
+        <a class="link link-hover" href="courses.html">Courses</a>
+        <a class="link link-hover" href="business.html">Business Ideas</a>
+      </div>
+      <div class="grid grid-flow-col gap-4 mt-4">
+        <a><i class="fab fa-facebook text-2xl"></i></a>
+        <a><i class="fab fa-twitter text-2xl"></i></a>
+        <a><i class="fab fa-instagram text-2xl"></i></a>
+        <a><i class="fab fa-youtube text-2xl"></i></a>
+      </div>
+    </nav>
+    <aside>
+      <p>Copyright © 2026 - All rights reserved by Coding Center</p>
+    </aside>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>

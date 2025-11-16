@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - Coding Center</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+
+<body class="min-h-screen bg-base-100">
+    <!-- Navigation -->
+    <div class="navbar bg-base-100 sticky top-0 z-50 shadow-md">
+        <div class="navbar-start">
+            <div class="dropdown">
+                <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h8m-8 6h16"></path>
+                    </svg>
+                </div>
+                <ul tabindex="0"
+                    class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="business.html">Business Ideas</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="spin.html">Spin Wheel</a></li>
+                </ul>
+            </div>
+            <a class="btn btn-ghost text-xl font-bold" href="index.html">Coding Center <span
+                    class="text-primary">C/></span></a>
+        </div>
+        <div class="navbar-center hidden lg:flex">
+            <ul class="menu menu-horizontal px-1">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="business.html">Business Ideas</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="spin.html">Spin Wheel</a></li>
+            </ul>
+        </div>
+        <div class="navbar-end">
+            <button class="btn btn-ghost btn-circle theme-toggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- FAQ Header -->
+    <section class="py-16 bg-gradient-to-br from-primary to-secondary text-primary-content">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-5xl font-bold mb-6 fade-in">Frequently Asked Questions</h1>
+            <p class="text-xl max-w-2xl mx-auto fade-in">Find answers to common questions about our courses, admission
+                process, and more.</p>
+        </div>
+    </section>
+
+    <!-- FAQ Content -->
+    <section class="py-16 bg-base-100">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <!-- General Questions -->
+            <div class="mb-12 fade-in">
+                <h2 class="text-3xl font-bold mb-8 text-center">General Questions</h2>
+                <div class="space-y-4">
+                    <div class="collapse collapse-arrow bg-base-200">
+                        <input type="radio" name="my-accordion-1" checked="checked" />
+                        <div class="collapse-title text-xl font-medium">
+                            What is Coding Center and what do you offer?
+                        </div>
+                        <div class="collapse-content">
+                            <p>Coding Center is a digital skills training institute located in Saidpur, Nilphamari. We
+                                offer comprehensive courses in Basic Computer, Digital Marketing, Web Design, and other
+                                tech-related fields to help students build successful careers in the digital industry.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="collapse collapse-arrow bg-base-200">
+                        <input type="radio" name="my-accordion-1" />
+                        <div class="collapse-title text-xl font-medium">
+                            Where is Coding Center located?
+                        </div>
+                        <div class="collapse-content">
+                            <p>We are located at Chini Mosque, Saidpur, Nilphamari. Our center is easily accessible and
+                                provides a comfortable learning environment for all students.</p>
+                        </div>
+                    </div>
+                    <div class="collapse collapse-arrow bg-base-200">
+                        <input type="radio" name="my-accordion-1" />
+                        <div class="collapse-title text-xl font-medium">
+                            What are your operating hours?
+                        </div>
+                        <div class="collapse-content">
+                            <p>We are open from 9:00 AM to 8:00 PM, seven days a week. We offer flexible batch timings
+                                to accommodate students' schedules.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Course Related Questions -->
+            <div class="mb-12 fade-in">
+                <h2 class="text-3xl font-bold mb-8 text-center">Course Related Questions</h2>
+                <div class="space-y-4">
+                    <div class="collapse collapse-arrow bg-base-200">
+                        <input type="radio" name="my-accordion-2" />
+                        <div class="collapse-title text-xl font-medium">
+                            Do I need any prior experience to join your courses?
+                        </div>
+                        <div class="collapse-content">
+                            <p>No prior experience is required for our Basic Computer course. For other courses, basic
+                                computer knowledge is recommended but not mandatory. Our courses are designed to take
+                                you from beginner to professional level.</p>
+                        </div>
+                    </div>
+                    <div class="collapse collapse-arrow bg-base-200">
+                        <input type="radio" name="my-accordion-2" />
+                        <div class="collapse-title text-xl font-medium">
+                            What is the duration of your courses?
+                        </div>
+                        <div class="collapse-content">
+                            <p>Course durations vary:
+                                <br>• Basic Computer: 2 months
+                                <br>• Digital Marketing: 3 months
+                                <br>• Web Design: 4 months
+                                <br>We also offer flexible learning options for working professionals.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="collapse collapse-arrow bg-base-200">
+                        <input type="radio" name="my-accordion-2" />
+                        <div class="collapse-title text-xl font-medium">
+                            Do you provide certificates after course completion?
+                        </div>
+                        <div class="collapse-content">
+                            <p>Yes, we provide certificates of completion for all our courses. These certificates are
+                                recognized by local businesses and can help you in your job search or freelancing
+                                career.</p>
+                        </div>
+                    </div>
+                    <div class="collapse collapse-arrow bg-base-200">
+                        <input type="radio" name="my-accordion-2" />
+                        <div class="collapse-title text-xl font-medium">
+                            What kind of support do you provide after course completion?
+                        </div>
+                        <div class="collapse-content">
+                            <p>We offer lifetime career support including:
+                                <br>• Job placement assistance
+                                <br>• Freelancing guidance
+                                <br>• Portfolio building help
+                                <br>• Interview preparation
+                                <br>• Ongoing mentorship
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Admission & Payment Questions -->
+            <div class="mb-12 fade-in">
+                <h2 class="text-3xl font-bold mb-8 text-center">Admission & Payment</h2>
+                <div class="space-y-4">
+                    <div class="collapse collapse-arrow bg-base-200">
+                        <input type="radio" name="my-accordion-3" />
+                        <div class="collapse-title text-xl font-medium">
+                            How can I enroll in a course?
+                        </div>
+                        <div class="collapse-content">
+                            <p>You can enroll by:
+                                <br>1. Visiting our center in person
+                                <br>2. Calling us at 01765094092
+                                <br>3. Using the contact form on our website
+                                <br>4. Emailing us at codingcenter0@gmail.com
+                            </p>
+                        </div>
+                    </div>
+                    <div class="collapse collapse-arrow bg-base-200">
+                        <input type="radio" name="my-accordion-3" />
+                        <div class="collapse-title text-xl font-medium">
+                            Do you offer installment plans for course fees?
+                        </div>
+                        <div class="collapse-content">
+                            <p>Yes, we offer flexible installment plans for all our courses. You can discuss the payment
+                                options during admission, and we'll create a plan that works for you.</p>
+                        </div>
+                    </div>
+                    <div class="collapse collapse-arrow bg-base-200">
+                        <input type="radio" name="my-accordion-3" />
+                        <div class="collapse-title text-xl font-medium">
+                            Are there any discounts available?
+                        </div>
+                        <div class="collapse-content">
+                            <p>Yes, we offer various discounts including:
+                                <br>• Early bird registration
+                                <br>• Group enrollment (2+ students)
+                                <br>• Special spin wheel discounts
+                                <br>• Referral bonuses
+                                <br>Visit our spin wheel page to try your luck for a discount!
+                            </p>
+                        </div>
+                    </div>
+                    <div class="collapse collapse-arrow bg-base-200">
+                        <input type="radio" name="my-accordion-3" />
+                        <div class="collapse-title text-xl font-medium">
+                            What is your refund policy?
+                        </div>
+                        <div class="collapse-content">
+                            <p>We offer a 7-day refund policy from the course start date. If you're not satisfied with
+                                the course, you can request a full refund within the first week.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Career & Job Support -->
+            <div class="fade-in">
+                <h2 class="text-3xl font-bold mb-8 text-center">Career & Job Support</h2>
+                <div class="space-y-4">
+                    <div class="collapse collapse-arrow bg-base-200">
+                        <input type="radio" name="my-accordion-4" />
+                        <div class="collapse-title text-xl font-medium">
+                            Do you help with job placement after course completion?
+                        </div>
+                        <div class="collapse-content">
+                            <p>Yes, we have a dedicated placement cell that helps students find job opportunities. We
+                                have partnerships with local businesses and digital agencies that regularly hire our
+                                graduates.</p>
+                        </div>
+                    </div>
+                    <div class="collapse collapse-arrow bg-base-200">
+                        <input type="radio" name="my-accordion-4" />
+                        <div class="collapse-title text-xl font-medium">
+                            Can I start freelancing after completing your courses?
+                        </div>
+                        <div class="collapse-content">
+                            <p>Absolutely! Our courses are designed with practical projects that help you build a
+                                portfolio. We also provide guidance on how to start freelancing on platforms like
+                                Fiverr, Upwork, and local marketplaces.</p>
+                        </div>
+                    </div>
+                    <div class="collapse collapse-arrow bg-base-200">
+                        <input type="radio" name="my-accordion-4" />
+                        <div class="collapse-title text-xl font-medium">
+                            What is the average salary I can expect after completing your courses?
+                        </div>
+                        <div class="collapse-content">
+                            <p>Salary expectations vary based on the course and individual skills:
+                                <br>• Basic Computer: 10,000 - 25,000 BDT/month
+                                <br>• Digital Marketing: 15,000 - 40,000 BDT/month
+                                <br>• Web Design: 20,000 - 60,000 BDT/month
+                                <br>Freelancers can earn significantly more based on projects.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Still Have Questions -->
+    <section class="py-16 bg-base-200">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-6">Still Have Questions?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">Can't find the answer you're looking for? Please get in touch with
+                our team.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="contact.html" class="btn btn-primary btn-lg">Contact Us</a>
+                <a href="tel:01765094092" class="btn btn-outline btn-lg">
+                    <i class="fas fa-phone mr-2"></i>Call Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer footer-center p-10 bg-base-200 text-base-content rounded">
+        <aside>
+            <h2 class="text-2xl font-bold">Coding Center <span class="text-primary">C/></span></h2>
+            <p class="font-bold">
+                Chini Mosque, Saidpur, Nilphamari
+            </p>
+            <p>Contact: 01309231868</p>
+            <p>Email: cse.bishalsaha@gmail.com</p>
+        </aside>
+        <nav>
+            <div class="grid grid-flow-col gap-4">
+                <a class="link link-hover" href="about.html">About us</a>
+                <a class="link link-hover" href="contact.html">Contact</a>
+                <a class="link link-hover" href="courses.html">Courses</a>
+                <a class="link link-hover" href="business.html">Business Ideas</a>
+            </div>
+            <div class="grid grid-flow-col gap-4 mt-4">
+                <a><i class="fab fa-facebook text-2xl"></i></a>
+                <a><i class="fab fa-twitter text-2xl"></i></a>
+                <a><i class="fab fa-instagram text-2xl"></i></a>
+                <a><i class="fab fa-youtube text-2xl"></i></a>
+            </div>
+        </nav>
+        <aside>
+            <p>Copyright © 2026 - All rights reserved by Coding Center</p>
+        </aside>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Coding Center</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .error {
+            border-color: #ef4444;
+        }
+
+        .error-message {
+            color: #ef4444;
+            font-size: 0.875rem;
+            margin-top: 0.25rem;
+        }
+    </style>
+</head>
+
+<body class="min-h-screen bg-base-100">
+    <!-- Navigation -->
+    <div class="navbar bg-base-100 sticky top-0 z-50 shadow-md">
+        <div class="navbar-start">
+            <div class="dropdown">
+                <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h8m-8 6h16"></path>
+                    </svg>
+                </div>
+                <ul tabindex="0"
+                    class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="business.html">Business Ideas</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="spin.html">Spin Wheel</a></li>
+                </ul>
+            </div>
+            <a class="btn btn-ghost text-xl font-bold" href="index.html">Coding Center <span
+                    class="text-primary">C/></span></a>
+        </div>
+        <div class="navbar-center hidden lg:flex">
+            <ul class="menu menu-horizontal px-1">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="business.html">Business Ideas</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="spin.html">Spin Wheel</a></li>
+            </ul>
+        </div>
+        <div class="navbar-end">
+            <button class="btn btn-ghost btn-circle theme-toggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Contact Header -->
+    <section class="py-16 bg-gradient-to-br from-primary to-secondary text-primary-content">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-5xl font-bold mb-6 fade-in">Contact Us</h1>
+            <p class="text-xl max-w-2xl mx-auto fade-in">Get in touch with us to start your digital journey. We're here
+                to help you succeed.</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="py-16 bg-base-100">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Contact Information -->
+                <div class="fade-in">
+                    <h2 class="text-3xl font-bold mb-8">Get In Touch</h2>
+                    <div class="space-y-6">
+                        <div class="card bg-base-200 shadow-xl card-hover">
+                            <div class="card-body">
+                                <div class="flex items-center">
+                                    <div class="text-3xl text-primary mr-4">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="card-title">Our Location</h3>
+                                        <p>Chini Mosque, Saidpur, Nilphamari</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card bg-base-200 shadow-xl card-hover">
+                            <div class="card-body">
+                                <div class="flex items-center">
+                                    <div class="text-3xl text-primary mr-4">
+                                        <i class="fas fa-phone"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="card-title">Phone Number</h3>
+                                        <p>01765094092</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card bg-base-200 shadow-xl card-hover">
+                            <div class="card-body">
+                                <div class="flex items-center">
+                                    <div class="text-3xl text-primary mr-4">
+                                        <i class="fas fa-envelope"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="card-title">Email Address</h3>
+                                        <p>codingcenter0@gmail.com</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card bg-base-200 shadow-xl card-hover">
+                            <div class="card-body">
+                                <div class="flex items-center">
+                                    <div class="text-3xl text-primary mr-4">
+                                        <i class="fas fa-clock"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="card-title">Opening Hours</h3>
+                                        <p>9:00 AM - 8:00 PM (Everyday)</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Media -->
+                    <div class="mt-8">
+                        <h3 class="text-2xl font-bold mb-4">Follow Us</h3>
+                        <div class="flex space-x-4">
+                            <a class="btn btn-circle btn-primary">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a class="btn btn-circle btn-secondary">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a class="btn btn-circle btn-accent">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a class="btn btn-circle btn-info">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a class="btn btn-circle btn-error">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="fade-in">
+                    <h2 class="text-3xl font-bold mb-8">Send us a Message</h2>
+                    <form id="contactForm" class="space-y-6">
+                        <div class="form-control">
+                            <label class="label">
+                                <span class="label-text font-semibold">Full Name</span>
+                            </label>
+                            <input type="text" id="fullName" placeholder="Enter your full name"
+                                class="input input-bordered w-full">
+                            <div id="nameError" class="error-message hidden">Please enter your full name</div>
+                        </div>
+
+                        <div class="form-control">
+                            <label class="label">
+                                <span class="label-text font-semibold">Email Address</span>
+                            </label>
+                            <input type="email" id="email" placeholder="Enter your email"
+                                class="input input-bordered w-full">
+                            <div id="emailError" class="error-message hidden">Please enter a valid email address</div>
+                        </div>
+
+                        <div class="form-control">
+                            <label class="label">
+                                <span class="label-text font-semibold">Phone Number</span>
+                            </label>
+                            <input type="tel" id="phone" placeholder="Enter your phone number"
+                                class="input input-bordered w-full">
+                            <div id="phoneError" class="error-message hidden">Please enter a valid phone number</div>
+                        </div>
+
+                        <div class="form-control">
+                            <label class="label">
+                                <span class="label-text font-semibold">Course Interest</span>
+                            </label>
+                            <select id="courseInterest" class="select select-bordered w-full">
+                                <option value="" disabled selected>Select a course</option>
+                                <option value="basic-computer">Basic Computer (3,499৳)</option>
+                                <option value="digital-marketing">Digital Marketing (6,499৳)</option>
+                                <option value="web-design">Web Design (9,999৳)</option>
+                                <option value="other">Other/Not Sure</option>
+                            </select>
+                        </div>
+
+                        <div class="form-control">
+                            <label class="label">
+                                <span class="label-text font-semibold">Message</span>
+                            </label>
+                            <textarea id="message" rows="5"
+                                placeholder="Tell us about your requirements or questions..."
+                                class="textarea textarea-bordered w-full"></textarea>
+                            <div id="messageError" class="error-message hidden">Please enter your message</div>
+                        </div>
+
+                        <div class="form-control">
+                            <button type="submit" class="btn btn-primary btn-lg">
+                                <i class="fas fa-paper-plane mr-2"></i>Send Message
+                            </button>
+                        </div>
+                    </form>
+
+                    <!-- Success Message -->
+                    <div id="successMessage" class="alert alert-success mt-6 hidden">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Thank you! Your message has been sent successfully. We'll get back to you soon.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="py-16 bg-base-200">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 fade-in">Find Us Here</h2>
+            <div class="card bg-base-100 shadow-xl fade-in">
+                <div class="card-body">
+                    <div
+                        class="bg-gradient-to-r from-blue-400 to-purple-500 h-64 rounded-lg flex items-center justify-center text-white text-center">
+                        <div>
+                            <i class="fas fa-map-marked-alt text-6xl mb-4"></i>
+                            <h3 class="text-2xl font-bold">Coding Center Location</h3>
+                            <p class="text-lg mt-2">Chini Mosque, Saidpur, Nilphamari</p>
+                            <p class="mt-4">We're located in the heart of Saidpur, easily accessible from all parts of
+                                the city.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-primary text-primary-content">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-6">Ready to Start Your Journey?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">Join hundreds of successful students who transformed their careers
+                with our courses.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="courses.html" class="btn btn-accent btn-lg">View Courses</a>
+                <a href="tel:01765094092" class="btn btn-outline btn-lg">
+                    <i class="fas fa-phone mr-2"></i>Call Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer footer-center p-10 bg-base-200 text-base-content rounded">
+        <aside>
+            <h2 class="text-2xl font-bold">Coding Center <span class="text-primary">C/></span></h2>
+            <p class="font-bold">
+                Chini Mosque, Saidpur, Nilphamari
+            </p>
+            <p>Contact: 01309231868</p>
+            <p>Email: cse.bishalsaha@gmail.com</p>
+        </aside>
+        <nav>
+            <div class="grid grid-flow-col gap-4">
+                <a class="link link-hover" href="about.html">About us</a>
+                <a class="link link-hover" href="contact.html">Contact</a>
+                <a class="link link-hover" href="courses.html">Courses</a>
+                <a class="link link-hover" href="business.html">Business Ideas</a>
+            </div>
+            <div class="grid grid-flow-col gap-4 mt-4">
+                <a><i class="fab fa-facebook text-2xl"></i></a>
+                <a><i class="fab fa-twitter text-2xl"></i></a>
+                <a><i class="fab fa-instagram text-2xl"></i></a>
+                <a><i class="fab fa-youtube text-2xl"></i></a>
+            </div>
+        </nav>
+        <aside>
+            <p>Copyright © 2023 - All rights reserved by Coding Center</p>
+        </aside>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const contactForm = document.getElementById('contactForm');
+            const successMessage = document.getElementById('successMessage');
+
+            contactForm.addEventListener('submit', function (e) {
+                e.preventDefault();
+
+                // Reset previous errors
+                resetErrors();
+
+                // Get form values
+                const fullName = document.getElementById('fullName').value.trim();
+                const email = document.getElementById('email').value.trim();
+                const phone = document.getElementById('phone').value.trim();
+                const message = document.getElementById('message').value.trim();
+
+                let isValid = true;
+
+                // Validate full name
+                if (fullName === '') {
+                    showError('fullName', 'nameError', 'Please enter your full name');
+                    isValid = false;
+                }
+
+                // Validate email
+                if (email === '') {
+                    showError('email', 'emailError', 'Please enter your email address');
+                    isValid = false;
+                } else if (!isValidEmail(email)) {
+                    showError('email', 'emailError', 'Please enter a valid email address');
+                    isValid = false;
+                }
+
+                // Validate phone
+                if (phone === '') {
+                    showError('phone', 'phoneError', 'Please enter your phone number');
+                    isValid = false;
+                } else if (!isValidPhone(phone)) {
+                    showError('phone', 'phoneError', 'Please enter a valid phone number');
+                    isValid = false;
+                }
+
+                // Validate message
+                if (message === '') {
+                    showError('message', 'messageError', 'Please enter your message');
+                    isValid = false;
+                }
+
+                if (isValid) {
+                    // In a real application, you would send the form data to a server here
+                    // For this frontend-only example, we'll just show a success message
+
+                    // Show success message
+                    successMessage.classList.remove('hidden');
+
+                    // Reset form
+                    contactForm.reset();
+
+                    // Hide success message after 5 seconds
+                    setTimeout(() => {
+                        successMessage.classList.add('hidden');
+                    }, 5000);
+                }
+            });
+
+            function showError(fieldId, errorId, message) {
+                const field = document.getElementById(fieldId);
+                const errorElement = document.getElementById(errorId);
+
+                field.classList.add('error');
+                errorElement.textContent = message;
+                errorElement.classList.remove('hidden');
+            }
+
+            function resetErrors() {
+                const errorElements = document.querySelectorAll('.error-message');
+                const fields = document.querySelectorAll('.input, .textarea, .select');
+
+                errorElements.forEach(element => {
+                    element.classList.add('hidden');
+                });
+
+                fields.forEach(field => {
+                    field.classList.remove('error');
+                });
+            }
+
+            function isValidEmail(email) {
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                return emailRegex.test(email);
+            }
+
+            function isValidPhone(phone) {
+                // Simple validation for Bangladeshi phone numbers
+                const phoneRegex = /^(?:\+88|01)?\d{11}$/;
+                return phoneRegex.test(phone.replace(/\s/g, ''));
+            }
+        });
+    </script>
+</body>
+
+</html>

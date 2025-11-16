@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Ideas - Coding Center</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+
+<body class="min-h-screen bg-base-100">
+    <!-- Navigation -->
+    <div class="navbar bg-base-100 sticky top-0 z-50 shadow-md">
+        <div class="navbar-start">
+            <div class="dropdown">
+                <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h8m-8 6h16"></path>
+                    </svg>
+                </div>
+                <ul tabindex="0"
+                    class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="business.html">Business Ideas</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="spin.html">Spin Wheel</a></li>
+                </ul>
+            </div>
+            <a class="btn btn-ghost text-xl font-bold" href="index.html">Coding Center <span
+                    class="text-primary">C/></span></a>
+        </div>
+        <div class="navbar-center hidden lg:flex">
+            <ul class="menu menu-horizontal px-1">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="business.html">Business Ideas</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="spin.html">Spin Wheel</a></li>
+            </ul>
+        </div>
+        <div class="navbar-end">
+            <button class="btn btn-ghost btn-circle theme-toggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Business Ideas Header -->
+    <section class="py-16 bg-gradient-to-br from-primary to-secondary text-primary-content">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-5xl font-bold mb-6 fade-in">Business Ideas</h1>
+            <p class="text-xl max-w-2xl mx-auto fade-in">Turn your digital skills into profitable business ventures.
+                Start your entrepreneurial journey today.</p>
+        </div>
+    </section>
+
+    <!-- Web Design Business Ideas -->
+    <section class="py-16 bg-base-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-4 fade-in">Web Design & Development Business</h2>
+            <p class="text-center text-lg mb-12 max-w-2xl mx-auto fade-in">Start your own web design agency with these
+                profitable service ideas.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+                <div class="card bg-base-200 shadow-xl card-hover fade-in">
+                    <div class="card-body">
+                        <div class="text-4xl text-primary mb-4">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h3 class="card-title">Local Business Websites</h3>
+                        <p>Create professional websites for local shops, restaurants, and service providers.</p>
+                        <div class="badge badge-primary">Income: 5,000 - 50,000 BDT per project</div>
+                    </div>
+                </div>
+
+                <div class="card bg-base-200 shadow-xl card-hover fade-in">
+                    <div class="card-body">
+                        <div class="text-4xl text-primary mb-4">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <h3 class="card-title">E-commerce Store Development</h3>
+                        <p>Build online stores for businesses looking to sell products online.</p>
+                        <div class="badge badge-primary">Income: 15,000 - 1,00,000 BDT per project</div>
+                    </div>
+                </div>
+
+                <div class="card bg-base-200 shadow-xl card-hover fade-in">
+                    <div class="card-body">
+                        <div class="text-4xl text-primary mb-4">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <h3 class="card-title">Freelance Services</h3>
+                        <p>Offer your services on platforms like Fiverr, Upwork, and Freelancer.com.</p>
+                        <div class="badge badge-primary">Income: $10 - $50 per hour</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-base-200 p-8 rounded-lg fade-in">
+                <h3 class="text-2xl font-bold mb-4 text-center">Easy Start Guide</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="text-center">
+                        <div class="text-4xl text-primary mb-2">👥</div>
+                        <h4 class="font-bold mb-2">Form Small Team</h4>
+                        <p>Partner with 1-2 other skilled individuals</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl text-primary mb-2">💰</div>
+                        <h4 class="font-bold mb-2">Create Packages</h4>
+                        <p>Offer packages: 5,000 | 12,000 | 20,000 BDT</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl text-primary mb-2">📱</div>
+                        <h4 class="font-bold mb-2">Run Facebook Ads</h4>
+                        <p>Target local businesses to get customers</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Digital Marketing Business Ideas -->
+    <section class="py-16 bg-base-200">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 fade-in">Digital Marketing Business Ideas</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="card bg-base-100 shadow-xl card-hover fade-in">
+                    <div class="card-body">
+                        <div class="flex items-start mb-4">
+                            <div class="text-3xl text-primary mr-4">
+                                <i class="fab fa-facebook"></i>
+                            </div>
+                            <div>
+                                <h3 class="card-title">Social Media Agency</h3>
+                                <p class="text-sm text-gray-600">Manage social media for businesses</p>
+                            </div>
+                        </div>
+                        <ul class="space-y-2 mb-4">
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-2"></i>
+                                Content creation & scheduling
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-2"></i>
+                                Community management
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-2"></i>
+                                Performance analytics
+                            </li>
+                        </ul>
+                        <div class="badge badge-outline">Income: 10,000 - 50,000 BDT/month per client</div>
+                    </div>
+                </div>
+
+                <div class="card bg-base-100 shadow-xl card-hover fade-in">
+                    <div class="card-body">
+                        <div class="flex items-start mb-4">
+                            <div class="text-3xl text-primary mr-4">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div>
+                                <h3 class="card-title">Freelance Marketing</h3>
+                                <p class="text-sm text-gray-600">Offer specialized marketing services</p>
+                            </div>
+                        </div>
+                        <ul class="space-y-2 mb-4">
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-2"></i>
+                                Facebook & Instagram Ads
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-2"></i>
+                                Google Ads management
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-2"></i>
+                                SEO services
+                            </li>
+                        </ul>
+                        <div class="badge badge-outline">Income: 5,000 - 25,000 BDT/month per client</div>
+                    </div>
+                </div>
+
+                <div class="card bg-base-100 shadow-xl card-hover fade-in">
+                    <div class="card-body">
+                        <div class="flex items-start mb-4">
+                            <div class="text-3xl text-primary mr-4">
+                                <i class="fas fa-link"></i>
+                            </div>
+                            <div>
+                                <h3 class="card-title">Affiliate Marketing</h3>
+                                <p class="text-sm text-gray-600">Promote products and earn commissions</p>
+                            </div>
+                        </div>
+                        <ul class="space-y-2 mb-4">
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-2"></i>
+                                Create review websites
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-2"></i>
+                                Social media promotion
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-2"></i>
+                                Email marketing campaigns
+                            </li>
+                        </ul>
+                        <div class="badge badge-outline">Income: 5,000 - 1,00,000 BDT/month</div>
+                    </div>
+                </div>
+
+                <div class="card bg-base-100 shadow-xl card-hover fade-in">
+                    <div class="card-body">
+                        <div class="flex items-start mb-4">
+                            <div class="text-3xl text-primary mr-4">
+                                <i class="fab fa-youtube"></i>
+                            </div>
+                            <div>
+                                <h3 class="card-title">YouTube/Content Marketing</h3>
+                                <p class="text-sm text-gray-600">Create engaging video content</p>
+                            </div>
+                        </div>
+                        <ul class="space-y-2 mb-4">
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-2"></i>
+                                Educational tutorials
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-2"></i>
+                                Product reviews
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-2"></i>
+                                Entertainment content
+                            </li>
+                        </ul>
+                        <div class="badge badge-outline">Income: 10,000 - 5,00,000 BDT/month</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Microsoft Office Business Ideas -->
+    <section class="py-16 bg-base-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 fade-in">Microsoft Office Related Online Business</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="card bg-base-200 shadow-xl card-hover fade-in">
+                    <div class="card-body text-center">
+                        <div class="text-4xl text-primary mb-4">
+                            <i class="fas fa-file-word"></i>
+                        </div>
+                        <h3 class="card-title justify-center">Document Formatting</h3>
+                        <p>Professional document formatting services</p>
+                        <div class="badge badge-primary mt-2">Income: 500 - 5,000 BDT per project</div>
+                    </div>
+                </div>
+
+                <div class="card bg-base-200 shadow-xl card-hover fade-in">
+                    <div class="card-body text-center">
+                        <div class="text-4xl text-primary mb-4">
+                            <i class="fas fa-file-excel"></i>
+                        </div>
+                        <h3 class="card-title justify-center">Excel Data Analysis</h3>
+                        <p>Data organization and analysis services</p>
+                        <div class="badge badge-primary mt-2">Income: 1,000 - 10,000 BDT per project</div>
+                    </div>
+                </div>
+
+                <div class="card bg-base-200 shadow-xl card-hover fade-in">
+                    <div class="card-body text-center">
+                        <div class="text-4xl text-primary mb-4">
+                            <i class="fas fa-file-powerpoint"></i>
+                        </div>
+                        <h3 class="card-title justify-center">Presentation Design</h3>
+                        <p>Create professional presentations</p>
+                        <div class="badge badge-primary mt-2">Income: 1,000 - 15,000 BDT per project</div>
+                    </div>
+                </div>
+
+                <div class="card bg-base-200 shadow-xl card-hover fade-in">
+                    <div class="card-body text-center">
+                        <div class="text-4xl text-primary mb-4">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <h3 class="card-title justify-center">Report Generation</h3>
+                        <p>Automated report creation services</p>
+                        <div class="badge badge-primary mt-2">Income: 2,000 - 20,000 BDT per project</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-primary text-primary-content">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-6">Ready to Start Your Business?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">Learn the skills you need to launch your digital business with our
+                comprehensive courses.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="courses.html" class="btn btn-accent btn-lg">Explore Courses</a>
+                <a href="contact.html" class="btn btn-outline btn-lg">Get Consultation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer footer-center p-10 bg-base-200 text-base-content rounded">
+        <aside>
+            <h2 class="text-2xl font-bold">Coding Center <span class="text-primary">C/></span></h2>
+            <p class="font-bold">
+                Chini Mosque, Saidpur, Nilphamari
+            </p>
+            <p>Contact: 01309231868</p>
+            <p>Email: cse.bishalsaha@gmail.com</p>
+        </aside>
+        <nav>
+            <div class="grid grid-flow-col gap-4">
+                <a class="link link-hover" href="about.html">About us</a>
+                <a class="link link-hover" href="contact.html">Contact</a>
+                <a class="link link-hover" href="courses.html">Courses</a>
+                <a class="link link-hover" href="business.html">Business Ideas</a>
+            </div>
+            <div class="grid grid-flow-col gap-4 mt-4">
+                <a><i class="fab fa-facebook text-2xl"></i></a>
+                <a><i class="fab fa-twitter text-2xl"></i></a>
+                <a><i class="fab fa-instagram text-2xl"></i></a>
+                <a><i class="fab fa-youtube text-2xl"></i></a>
+            </div>
+        </nav>
+        <aside>
+            <p>Copyright © 2026 - All rights reserved by Coding Center</p>
+        </aside>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
